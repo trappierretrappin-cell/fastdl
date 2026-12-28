@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+    "$basetexture" "pitch_fix/grass_detail"
+    "$translucent" 1
+    "$ignorez" 1
+    "$nofog" 1
+}
